@@ -19,7 +19,7 @@
 - 🚀 Full-stack developer and founder of **[NeoWeb](https://neoweb.website)**: **7 projects shipped for 5 clients**, with users in Peru, El Salvador and Bolivia
 - 🏥 IT Assistant at **OMED Clinic**, where I built the internal finance system used by its two locations
 - 🎓 Software Engineering at **Universidad Peruana de Ciencias Aplicadas (UPC)**
-- 🌎 Based in Lima, Peru (GMT-5) · working **100% remote** · Spanish (native), English (B2)
+- 🌎 Based in Lima, Peru (GMT-5) · working **100% remote** · Spanish (native), English (C1, [EF SET 64/100](https://cert.efset.org/VoEExV))
 - 🏐 Outside of code: volleyball, which is also the topic of my computer vision research
 
 ---
