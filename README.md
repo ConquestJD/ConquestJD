@@ -17,7 +17,7 @@
 ### 👨‍💻 About me
 
 - 🚀 Full-stack developer and founder of **[NeoWeb](https://neoweb.website)**: **7 projects shipped for 5 clients**, with users in Peru, El Salvador and Bolivia
-- 🏥 IT Assistant at **Centro Oncológico Omed** (oncology center), where I built the internal finance system used by its two locations
+- 🏥 IT Assistant at **Centro Oncológico Omed** (oncology center), where I built the internal management system used by its two locations (17 modules)
 - 🎓 Software Engineering at **Universidad Peruana de Ciencias Aplicadas (UPC)**
 - 🌎 Based in Lima, Peru (GMT-5) · working **100% remote** · Spanish (native), English (C1, [EF SET 64/100](https://cert.efset.org/VoEExV))
 - 🏐 Outside of code: volleyball, which is also the topic of my computer vision research
@@ -61,7 +61,7 @@
 | **[course-enrollment-api](https://github.com/ConquestJD/course-enrollment-api)** | Public REST API for selling courses: JWT auth, seat reservations, **Izipay payments with signed, idempotent IPN**, 46 tests and CI on MySQL | FastAPI · SQLAlchemy · MySQL · Docker |
 | **[LICEUM](https://neoweb.website/portafolio/liceum)** | Course platform for a surgical training center: online enrollment, **Izipay payments**, admin panel, ES/EN | Angular 19 · FastAPI · MySQL |
 | **[SML Portal](https://github.com/ConquestJD/portal-SML)** | School portal with **4 roles** (student, teacher, parent, admin): grades, attendance, messaging · [API repo](https://github.com/ConquestJD/sml-portal-api) | Angular · NestJS · Prisma · PostgreSQL · Redis |
-| **[OMED Finance](https://neoweb.website/portafolio/omed-financial)** | Internal finance system for an oncology center: **8+ modules**, dashboard, automated PDF/Excel reports | Angular · RxJS · JWT · MySQL · Chart.js |
+| **[OMED Clinic System](https://neoweb.website/portafolio/omed-financial)** | Internal management system for an oncology center with two locations: **17 modules** (patients, consultations, surgeries, hospitalization, payments, pharmacy, HR), dashboard, automated PDF/Excel reports | Angular · RxJS · JWT · MySQL · Chart.js |
 | **[Hombre Universal API](https://github.com/ConquestJD/Hombre-Universal-backend)** | REST API for a digital magazine: publications, comments, uploads, Swagger docs | NestJS · Prisma · PostgreSQL |
 | **[NeoWeb](https://github.com/ConquestJD/neoweb)** | My studio's website with SSR and technical SEO · [live](https://neoweb.website) | Angular 20 · TailwindCSS · GSAP |
 
