@@ -58,7 +58,6 @@
 
 | Project | Description | Built with |
 |:--|:--|:--|
-| **[course-enrollment-api](https://github.com/ConquestJD/course-enrollment-api)** | Public REST API for selling courses: JWT auth, seat reservations, **Izipay payments with signed, idempotent IPN**, 46 tests and CI on MySQL | FastAPI · SQLAlchemy · MySQL · Docker |
 | **[LICEUM](https://neoweb.website/portafolio/liceum)** | Course platform for a surgical training center: online enrollment, **Izipay payments**, admin panel, ES/EN | Angular 19 · FastAPI · MySQL |
 | **[SML Portal](https://github.com/ConquestJD/portal-SML)** | School portal with **4 roles** (student, teacher, parent, admin): grades, attendance, messaging · [API repo](https://github.com/ConquestJD/sml-portal-api) | Angular · NestJS · Prisma · PostgreSQL · Redis |
 | **[OMED Clinic System](https://neoweb.website/portafolio/omed-financial)** | Internal management system for an oncology center with two locations: **17 modules** (patients, consultations, surgeries, hospitalization, payments, pharmacy, HR), dashboard, automated PDF/Excel reports | Angular · RxJS · JWT · MySQL · Chart.js |
